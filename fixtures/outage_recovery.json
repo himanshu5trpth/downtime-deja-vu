@@ -1,0 +1,31 @@
+{
+  "tenant_id": "hosp-ops-01",
+  "subject_id": "outage-win-20261210",
+  "policy_version": "downtime-rec-v1",
+  "feed_current": true,
+  "scope_complete": true,
+  "downtime_events": [
+    {
+      "id": "DT-1",
+      "hash": "h111",
+      "label": "STAT Potassium blood draw",
+      "owner": "icu-rn",
+      "time": "2026-12-10T02:15:00Z"
+    },
+    {
+      "id": "DT-2",
+      "hash": "h222",
+      "label": "Verbal order: normal saline bolus",
+      "owner": "oncall-md",
+      "time": "2026-12-10T02:40:00Z"
+    }
+  ],
+  "recovered_events": [
+    {
+      "id": "DT-1",
+      "hash": "h111",
+      "label": "STAT Potassium blood draw",
+      "time": "2026-12-10T04:10:00Z"
+    }
+  ]
+}

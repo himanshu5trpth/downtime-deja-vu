@@ -1,0 +1,17 @@
+{
+  "name": "downtime-deja-vu-marketplace",
+  "owner": {
+    "name": "Himanshu Tripathi"
+  },
+  "plugins": [
+    {
+      "name": "downtime-deja-vu",
+      "source": {
+        "source": "github",
+        "repo": "himanshu5trpth/downtime-deja-vu"
+      },
+      "description": "Downtime D\u00e9j\u00e0 Vu: The EHR came back. Did all the work come back?",
+      "version": "0.1.0"
+    }
+  ]
+}

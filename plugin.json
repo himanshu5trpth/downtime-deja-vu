@@ -1,0 +1,18 @@
+{
+  "name": "downtime-deja-vu",
+  "displayName": "Downtime D\u00e9j\u00e0 Vu",
+  "version": "0.1.0",
+  "description": "Downtime D\u00e9j\u00e0 Vu: The EHR came back. Did all the work come back?",
+  "author": {
+    "name": "Himanshu Tripathi"
+  },
+  "license": "MIT",
+  "homepage": "https://github.com/himanshu5trpth/downtime-deja-vu",
+  "repository": "https://github.com/himanshu5trpth/downtime-deja-vu",
+  "skills": [
+    "skills/downtime"
+  ],
+  "commands": [
+    "/downtime"
+  ]
+}

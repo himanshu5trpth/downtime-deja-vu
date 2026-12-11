@@ -1,0 +1,24 @@
+{
+  "tenant_id": "hosp-ops-01",
+  "subject_id": "outage-win-20261211",
+  "policy_version": "downtime-rec-v1",
+  "feed_current": false,
+  "scope_complete": false,
+  "downtime_events": [
+    {
+      "id": "DT-9",
+      "hash": "h900",
+      "label": "Insulin glargine 10 units",
+      "owner": "med-rn",
+      "time": "2026-12-11T03:00:00Z"
+    }
+  ],
+  "recovered_events": [
+    {
+      "id": "DT-9",
+      "hash": "h999-diff",
+      "label": "Insulin glargine 12 units",
+      "time": "2026-12-11T05:00:00Z"
+    }
+  ]
+}
